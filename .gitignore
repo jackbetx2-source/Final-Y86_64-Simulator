@@ -1,2 +1,5 @@
 temp_answer
 *.o
+*.ppt
+*.pptx
+/Y86-Report/
